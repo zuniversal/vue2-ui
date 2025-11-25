@@ -6,6 +6,7 @@ import '../components/css/demo.scss';
 import Demo from '../components/lib/demo/index.js';
 Vue.use(Demo); // 默认调用Demo组件的install方法，最后真正执行.component方法  Demo.install -> Vue.component(Demo.name, Demo);
 
+import '../components/css/card.scss';
 import Card from '../components/lib/card/index.js';
 Vue.use(Card);
 
