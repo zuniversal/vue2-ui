@@ -49,3 +49,6 @@ npm i node-sass -D
 4-3
 npm i vue-loader -D
 npm i webpack-cli -D
+
+4-4
+npm i gulp@4.0.2 gulp-sass@4.1.0 gulp-minify-css@1.2.4 -D

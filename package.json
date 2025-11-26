@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "builds": "npm run build:js && nom run build:css",
+    "build:css": "npx gulp sass",
     "build:js": "webpack --config ./webpack.component.js",
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
@@ -20,6 +22,9 @@
     "@vue/cli-service": "~5.0.0",
     "eslint": "^7.32.0",
     "eslint-plugin-vue": "^8.0.3",
+    "gulp": "^5.0.1",
+    "gulp-minify-css": "^1.2.4",
+    "gulp-sass": "^6.0.1",
     "node-sass": "^9.0.0",
     "sass-loader": "^16.0.6",
     "vue-loader": "^17.4.2",
