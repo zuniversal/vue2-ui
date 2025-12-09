@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[23],{341:function(n,t,l){"use strict";l.r(t);var o={name:"GlobalButton",methods:{onClick(){alert("按钮被点击！")}}},c=l(28),e=Object(c.a)(o,(function(){return(0,this._self._c)("button",{on:{click:this.onClick}},[this._v("点击我")])}),[],!1,null,null,null);t.default=e.exports}}]);
